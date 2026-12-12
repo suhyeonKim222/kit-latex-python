@@ -1,0 +1,16 @@
+method,metric,mean,std
+Logistic Regression,Balanced Accuracy,0.781,0.018
+Logistic Regression,Macro F1,0.767,0.020
+Logistic Regression,ROC AUC,0.854,0.016
+RBF SVM,Balanced Accuracy,0.821,0.015
+RBF SVM,Macro F1,0.812,0.017
+RBF SVM,ROC AUC,0.897,0.013
+Random Forest,Balanced Accuracy,0.836,0.021
+Random Forest,Macro F1,0.830,0.023
+Random Forest,ROC AUC,0.912,0.014
+Gradient Boosting,Balanced Accuracy,0.851,0.016
+Gradient Boosting,Macro F1,0.846,0.018
+Gradient Boosting,ROC AUC,0.926,0.011
+Multilayer Perceptron,Balanced Accuracy,0.842,0.024
+Multilayer Perceptron,Macro F1,0.834,0.026
+Multilayer Perceptron,ROC AUC,0.919,0.018
