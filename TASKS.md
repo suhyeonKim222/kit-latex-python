@@ -5,7 +5,7 @@ Work through unchecked tasks (`- [ ] ...`) strictly ONE per invocation. Update `
 ## Phase 1: Free Sample / Lead Magnet ($0)
 - [x] Initialize Python project skeleton (`pyproject.toml`, `requirements.txt`, `src/kit_latex_python/__init__.py`, `tests/`) and verify imports
 - [x] Create realistic benchmark dataset `examples/sample_metrics.csv` and a small CSV loader helper with input validation
-- [ ] Implement IEEE/Nature matplotlib style preset module (`src/kit_latex_python/styles.py`) with Okabe-Ito palette and `pdf.fonttype=42`
+- [x] Implement IEEE/Nature matplotlib style preset module (`src/kit_latex_python/styles.py`) with Okabe-Ito palette and `pdf.fonttype=42`
 - [ ] Implement vector PDF figure generator CLI (`src/kit_latex_python/plot_figures.py`) producing publication-ready `.pdf` plots from CSV
 - [ ] Implement CSV-to-LaTeX `booktabs` table generator (`src/kit_latex_python/csv_to_latex.py`) with special-character escaping and best-value bolding
 - [ ] Create Overleaf-ready academic paper template (`templates/paper/main.tex` and `templates/paper/references.bib`) embedding the sample plot and table
