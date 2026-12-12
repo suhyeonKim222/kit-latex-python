@@ -10,6 +10,7 @@ requires-python = ">=3.10"
 dependencies = ["matplotlib"]
 
 [project.scripts]
+csv-to-latex = "kit_latex_python.csv_to_latex:main"
 plot-figures = "kit_latex_python.plot_figures:main"
 
 [project.optional-dependencies]
