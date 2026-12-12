@@ -3,7 +3,7 @@
 Work through unchecked tasks (`- [ ] ...`) strictly ONE per invocation. Update `TASKS.md` and `STATE.md`, verify, and commit on `auto/agent-work`.
 
 ## Phase 1: Free Sample / Lead Magnet ($0)
-- [ ] Initialize Python project skeleton (`pyproject.toml`, `requirements.txt`, `src/kit_latex_python/__init__.py`, `tests/`) and verify imports
+- [x] Initialize Python project skeleton (`pyproject.toml`, `requirements.txt`, `src/kit_latex_python/__init__.py`, `tests/`) and verify imports
 - [ ] Create realistic benchmark dataset `examples/sample_metrics.csv` and a small CSV loader helper with input validation
 - [ ] Implement IEEE/Nature matplotlib style preset module (`src/kit_latex_python/styles.py`) with Okabe-Ito palette and `pdf.fonttype=42`
 - [ ] Implement vector PDF figure generator CLI (`src/kit_latex_python/plot_figures.py`) producing publication-ready `.pdf` plots from CSV
