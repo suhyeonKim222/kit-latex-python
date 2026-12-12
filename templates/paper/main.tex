@@ -1,0 +1,74 @@
+% Upload this directory's contents to Overleaf and compile main.tex with pdfLaTeX.
+\documentclass[10pt,twocolumn]{article}
+\usepackage[letterpaper,hmargin=0.65in,vmargin=0.75in]{geometry}
+\usepackage{array}
+\usepackage{booktabs}
+\usepackage{graphicx}
+
+\title{Reporting Classification Benchmark Results}
+\author{First Author and Second Author\\Department, Institution}
+\date{}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+This example reports balanced accuracy, macro F1, and ROC AUC for five
+classifiers using illustrative benchmark data. A vector figure shows variation
+in balanced accuracy, and a summary table compares all three metrics.
+\end{abstract}
+
+\section{Introduction}
+Multiple metrics provide complementary views of classifier performance.
+This example reports the mean and standard deviation for each method and metric.
+
+\section{Methods}
+The sample dataset provides summary statistics for logistic regression, an RBF
+support vector machine, random forest, gradient boosting, and a multilayer
+perceptron. The plot was generated with Matplotlib~\cite{hunter2007matplotlib}.
+
+\section{Results}
+Figure~\ref{fig:balanced-accuracy} compares balanced accuracy across methods.
+Table~\ref{tab:benchmark-metrics} lists all three metrics. Gradient boosting
+has the highest mean for each metric in this illustrative dataset.
+
+\begin{figure}[htbp]
+\centering
+% From the repository root, regenerate with:
+% plot-figures examples/sample_metrics.csv templates/paper/sample-plot.pdf --metric "Balanced Accuracy"
+\includegraphics[width=\columnwidth]{sample-plot.pdf}
+\caption{Mean balanced accuracy by classifier. Error bars show one standard
+deviation on either side of the mean.}
+\label{fig:balanced-accuracy}
+\end{figure}
+
+\begin{table}[htbp]
+\centering
+\caption{Benchmark metrics (mean $\pm$ standard deviation). The highest mean
+in each metric column is shown in bold.}
+\label{tab:benchmark-metrics}
+\footnotesize
+\setlength{\tabcolsep}{2pt}
+% Refresh the data rows from the generated tabular block.
+% csv-to-latex examples/sample_metrics.csv sample-table.tex
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.27\columnwidth}rrr@{}}
+\toprule
+Method & \shortstack[r]{Balanced\\Accuracy} & Macro F1 & ROC AUC \\
+\midrule
+Logistic Regression & 0.781 \(\pm\) 0.018 & 0.767 \(\pm\) 0.02 & 0.854 \(\pm\) 0.016 \\
+RBF SVM & 0.821 \(\pm\) 0.015 & 0.812 \(\pm\) 0.017 & 0.897 \(\pm\) 0.013 \\
+Random Forest & 0.836 \(\pm\) 0.021 & 0.83 \(\pm\) 0.023 & 0.912 \(\pm\) 0.014 \\
+Gradient Boosting & \textbf{0.851 \(\pm\) 0.016} & \textbf{0.846 \(\pm\) 0.018} & \textbf{0.926 \(\pm\) 0.011} \\
+Multilayer Perceptron & 0.842 \(\pm\) 0.024 & 0.834 \(\pm\) 0.026 & 0.919 \(\pm\) 0.018 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Conclusion}
+The plot highlights differences in balanced accuracy and the size of the
+standard deviations. The table provides the corresponding values for all
+three metrics.
+
+\bibliographystyle{unsrt}
+\bibliography{references}
+\end{document}

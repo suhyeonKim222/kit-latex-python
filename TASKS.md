@@ -8,7 +8,7 @@ Work through unchecked tasks (`- [ ] ...`) strictly ONE per invocation. Update `
 - [x] Implement IEEE/Nature matplotlib style preset module (`src/kit_latex_python/styles.py`) with Okabe-Ito palette and `pdf.fonttype=42`
 - [x] Implement vector PDF figure generator CLI (`src/kit_latex_python/plot_figures.py`) producing publication-ready `.pdf` plots from CSV
 - [x] Implement CSV-to-LaTeX `booktabs` table generator (`src/kit_latex_python/csv_to_latex.py`) with special-character escaping and best-value bolding
-- [ ] Create Overleaf-ready academic paper template (`templates/paper/main.tex` and `templates/paper/references.bib`) embedding the sample plot and table
+- [x] Create Overleaf-ready academic paper template (`templates/paper/main.tex` and `templates/paper/references.bib`) embedding the sample plot and table
 - [ ] Create responsive zero-dependency GitHub Pages landing page (`docs/index.html`) for the Free Sample and $24 Pro Kit
 
 ## Phase 2: Paid Pro Kit ($24) & Packaging
