@@ -9,6 +9,9 @@ description = "LaTeX and Python automation for STEM publications"
 requires-python = ">=3.10"
 dependencies = ["matplotlib"]
 
+[project.scripts]
+plot-figures = "kit_latex_python.plot_figures:main"
+
 [project.optional-dependencies]
 test = ["pytest"]
 
