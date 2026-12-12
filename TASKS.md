@@ -13,7 +13,7 @@ Work through unchecked tasks (`- [ ] ...`) strictly ONE per invocation. Update `
 
 ## Phase 2: Paid Pro Kit ($24) & Packaging
 - [ ] Expand `styles.py` and `plot_figures.py` to 10+ journal figure presets (IEEE, Nature, Science, NeurIPS, ICML, Elsevier, Springer, ACS, Beamer, Poster) and multi-panel plot types
-- [ ] Create Overleaf-ready Beamer conference presentation template (`templates/beamer/slides.tex`) and Academic CV template (`templates/cv/cv.tex`)
+- [x] Create Overleaf-ready Beamer conference presentation template (`templates/beamer/slides.tex`) and Academic CV template (`templates/cv/cv.tex`)
 - [ ] Implement automated ZIP packager (`scripts/build_release.py`) generating clean Free Sample and Pro Kit `.zip` bundles under `dist/`
 - [ ] Add comprehensive `pytest` unit test suite (`tests/`) covering styles, figure PDF generation, LaTeX table escaping/bolding, and release ZIP integrity
 - [ ] Write polished `README.md` and `FAQ.md` with quickstart commands, Overleaf instructions, and Gumroad/Lemon Squeezy packaging checklist
