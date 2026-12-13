@@ -1,0 +1,3 @@
+[console_scripts]
+csv-to-latex = kit_latex_python.csv_to_latex:main
+plot-figures = kit_latex_python.plot_figures:main

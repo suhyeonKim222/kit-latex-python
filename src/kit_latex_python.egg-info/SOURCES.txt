@@ -1,0 +1,13 @@
+pyproject.toml
+src/kit_latex_python/__init__.py
+src/kit_latex_python/csv_to_latex.py
+src/kit_latex_python/metrics.py
+src/kit_latex_python/plot_figures.py
+src/kit_latex_python/styles.py
+src/kit_latex_python.egg-info/PKG-INFO
+src/kit_latex_python.egg-info/SOURCES.txt
+src/kit_latex_python.egg-info/dependency_links.txt
+src/kit_latex_python.egg-info/entry_points.txt
+src/kit_latex_python.egg-info/requires.txt
+src/kit_latex_python.egg-info/top_level.txt
+tests/test_import.py
