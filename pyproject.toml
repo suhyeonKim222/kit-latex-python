@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "kit-latex-python"
+version = "0.1.0"
+description = "LaTeX and Python automation for STEM publications"
+requires-python = ">=3.10"
+dependencies = ["matplotlib"]
+
+[project.scripts]
+csv-to-latex = "kit_latex_python.csv_to_latex:main"
+plot-figures = "kit_latex_python.plot_figures:main"
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

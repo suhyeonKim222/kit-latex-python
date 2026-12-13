@@ -1,0 +1,75 @@
+% Upload this file to Overleaf, select cv.tex as the main document,
+% and compile with pdfLaTeX. Replace the illustrative entries with your own.
+\documentclass[10pt,letterpaper]{article}
+\usepackage[margin=0.8in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage{titlesec}
+\usepackage[dvipsnames]{xcolor}
+\usepackage[colorlinks=true,urlcolor=MidnightBlue]{hyperref}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{3pt}
+\titlespacing*{\section}{0pt}{1.5ex plus 0.3ex minus 0.2ex}{0.7ex}
+\raggedbottom
+
+% Keep entries in reverse chronological order within each section.
+% Arguments are the role or degree, dates, and institution or context.
+\newcommand{\cventry}[3]{%
+  \par\noindent\textbf{#1}\hfill\mbox{#2}\\
+  \textit{#3}\par
+}
+
+\begin{document}
+
+\begin{center}
+  {\LARGE\bfseries Alex Researcher}\par
+  Department of Engineering, Example University\par
+  \href{mailto:alex.researcher@example.org}{alex.researcher@example.org}
+  \quad\textbar\quad
+  \href{https://example.org}{Academic website}
+\end{center}
+
+\section*{Research Interests}
+Reproducible machine learning, uncertainty quantification, and scientific
+visualization.
+
+\section*{Education}
+\cventry{Ph.D. in Engineering}{2022--Present}{Example University}
+Dissertation: Reproducible evaluation of classifiers on imbalanced data.
+
+\cventry{B.S. in Applied Mathematics}{2018--2022}{Example College}
+
+\section*{Research Experience}
+\cventry{Graduate Research Assistant}{2022--Present}
+  {Computational Methods Lab, Example University}
+Develop benchmarking workflows for imbalanced datasets and publish the
+analysis code alongside manuscript figures.
+
+\section*{Selected Publications}
+% Replace this sample citation with your publication details and DOI link.
+\textbf{Researcher, A.}, and Collaborator, J. (2025).
+Reporting uncertainty in classifier benchmarks.
+\emph{Example Journal of Computational Methods}, 12(2), 41--52.
+
+\section*{Conference Presentations}
+\cventry{Reporting Classification Benchmark Results}{2025}
+  {Oral presentation, Example STEM Conference}
+
+\section*{Teaching}
+\cventry{Teaching Assistant, Introduction to Data Analysis}{2024}
+  {Department of Engineering, Example University}
+Led weekly Python labs and developed a rubric for reproducible reports.
+
+\section*{Awards and Funding}
+\cventry{Graduate Research Fellowship}{2023}{Example University}
+
+\section*{Academic Service}
+\cventry{Graduate Seminar Organizer}{2024--2025}
+  {Department of Engineering, Example University}
+
+\section*{Technical Skills}
+Python, R, LaTeX, Git, and reproducible data analysis.
+
+\end{document}

@@ -1,0 +1,97 @@
+% Upload this file to Overleaf, select slides.tex as the main document,
+% and compile with pdfLaTeX. Replace the illustrative content with your own.
+\documentclass[aspectratio=169,11pt]{beamer}
+\usetheme{Madrid}
+\usepackage{booktabs}
+
+\definecolor{ConferenceBlue}{HTML}{174A70}
+\setbeamercolor{structure}{fg=ConferenceBlue}
+\setbeamercolor{palette primary}{fg=white,bg=ConferenceBlue}
+\setbeamercolor{palette secondary}{fg=white,bg=ConferenceBlue!90!black}
+\setbeamercolor{palette tertiary}{fg=white,bg=ConferenceBlue!80!black}
+\setbeamertemplate{navigation symbols}{}
+\setbeamertemplate{bibliography item}[text]
+
+\title[Classification Benchmarks]{Reporting Classification Benchmark Results}
+\author[A. Researcher]{Alex Researcher}
+\institute[Example University]{Department of Engineering, Example University}
+\date{Example STEM Conference, 2026}
+
+\begin{document}
+
+\begin{frame}[plain]
+  \titlepage
+\end{frame}
+
+\section{Research question}
+\begin{frame}{How should we compare classifiers on imbalanced data?}
+  \begin{itemize}
+    \item Overall accuracy can hide low recall for underrepresented classes.
+    \item Balanced accuracy gives each class equal weight when averaging recall.
+    \item Macro F1 adds information about each model's precision and recall.
+  \end{itemize}
+\end{frame}
+
+\section{Methods}
+\begin{frame}{Evaluation protocol}
+  \begin{enumerate}
+    \item Compare logistic regression, random forest, and gradient boosting.
+    \item Evaluate each model on the same five stratified folds.
+    \item Summarize each metric across folds with its mean and standard deviation.
+  \end{enumerate}
+  \medskip
+  Use Matplotlib to export vector figures for the presentation~\cite{hunter2007}.
+\end{frame}
+
+\section{Results}
+\begin{frame}{Gradient boosting led on both metrics in this example}
+  \begin{columns}[c,onlytextwidth]
+    \begin{column}{0.61\textwidth}
+      \centering
+      \small
+      \begin{tabular}{@{}lrr@{}}
+        \toprule
+        Model & Bal. acc. & Macro F1 \\
+        \midrule
+        Logistic regression & 0.781 & 0.767 \\
+        Random forest & 0.836 & 0.830 \\
+        Gradient boosting & \textbf{0.851} & \textbf{0.846} \\
+        \bottomrule
+      \end{tabular}
+
+      \medskip
+      \footnotesize Illustrative fold means.
+    \end{column}
+    \begin{column}{0.36\textwidth}
+      % To show your own vector plot, upload a PDF and replace the block with
+      % \includegraphics[width=\linewidth]{your-figure.pdf}.
+      \begin{block}{Balanced accuracy}
+        Gradient boosting scored 7 percentage points above logistic regression.
+      \end{block}
+    \end{column}
+  \end{columns}
+\end{frame}
+
+\section{Conclusions}
+\begin{frame}{Conclusions}
+  \begin{itemize}
+    \item The two metrics ranked the three classifiers in the same order.
+    \item Shared folds make comparisons consistent across models.
+    \item An independent dataset can show whether the ranking generalizes.
+  \end{itemize}
+  \vfill
+  \centering Questions? \quad
+  \href{mailto:alex.researcher@example.org}{alex.researcher@example.org}
+\end{frame}
+
+\begin{frame}{Reference}
+  \small
+  \begin{thebibliography}{1}
+    \bibitem{hunter2007}
+      J.~D. Hunter.
+      \newblock Matplotlib: A 2D graphics environment.
+      \newblock \emph{Computing in Science \& Engineering}, 9(3), 90--95, 2007.
+  \end{thebibliography}
+\end{frame}
+
+\end{document}
